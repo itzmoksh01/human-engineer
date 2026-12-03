@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#16213f"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.045"/></pattern>
+    <radialGradient id="glow" cx="0.2" cy="0.15" r="0.8"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.28"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#glow)"/>
+  <g transform="translate(96 96) scale(1.25)">
+    <path d="M60 4 L108 30 V86 L60 112 L12 86 V30 Z" fill="none" stroke="url(#ac)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M36 58 L53 75 L86 40" fill="none" stroke="url(#ac)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="96" y="338" font-family="Inter, 'Segoe UI', sans-serif" font-size="104" font-weight="800" fill="#f8fafc" letter-spacing="-3">human-engineer</text>
+  <text x="100" y="404" font-family="Inter, 'Segoe UI', sans-serif" font-size="40" fill="#cbd5e1">Make Claude Code work like a careful senior engineer.</text>
+  <g font-family="Inter, 'Segoe UI', sans-serif" font-size="28" font-weight="600">
+    <rect x="100" y="452" width="340" height="62" rx="31" fill="#5eead4" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.55"/>
+    <text x="270" y="493" text-anchor="middle" fill="#99f6e4">Safety hooks that run</text>
+    <rect x="462" y="452" width="340" height="62" rx="31" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.55"/>
+    <text x="632" y="493" text-anchor="middle" fill="#bfdbfe">Proof before "done"</text>
+    <rect x="824" y="452" width="396" height="62" rx="31" fill="#c4b5fd" fill-opacity="0.12" stroke="#c4b5fd" stroke-opacity="0.55"/>
+    <text x="1022" y="493" text-anchor="middle" fill="#ddd6fe">Plain words, human voice</text>
+  </g>
+  <text x="100" y="584" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="26" fill="#64748b">19 commands · 3 review agents · zero dependencies · MIT</text>
+</svg>

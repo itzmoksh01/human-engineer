@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">human-engineer</title>
+  <desc id="d">Make Claude Code work like a careful senior engineer</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#16213f"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity="0.045"/></pattern>
+    <radialGradient id="glow" cx="0.15" cy="0.2" r="0.7"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.22"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glow)"/>
+  <g transform="translate(64 62)">
+    <path d="M60 4 L108 30 V86 L60 112 L12 86 V30 Z" fill="none" stroke="url(#ac)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M36 58 L53 75 L86 40" fill="none" stroke="url(#ac)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="220" y="116" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" fill="#f8fafc" letter-spacing="-1.5">human-engineer</text>
+  <text x="222" y="162" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="27" fill="#cbd5e1">Make Claude Code work like a careful senior engineer.</text>
+  <g font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="19" font-weight="600">
+    <rect x="222" y="196" width="262" height="42" rx="21" fill="#5eead4" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.5"/>
+    <text x="353" y="223" text-anchor="middle" fill="#99f6e4">Safety hooks that run</text>
+    <rect x="500" y="196" width="262" height="42" rx="21" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <text x="631" y="223" text-anchor="middle" fill="#bfdbfe">Proof before "done"</text>
+    <rect x="778" y="196" width="262" height="42" rx="21" fill="#c4b5fd" fill-opacity="0.12" stroke="#c4b5fd" stroke-opacity="0.5"/>
+    <text x="909" y="223" text-anchor="middle" fill="#ddd6fe">Plain words, human voice</text>
+  </g>
+  <text x="222" y="285" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="17" fill="#64748b">v3.0.0  ·  zero dependencies  ·  MIT  ·  coders and non-coders</text>
+</svg>

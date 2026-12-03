@@ -1,0 +1,41 @@
+{
+  "name": "human-engineer",
+  "version": "3.0.0",
+  "description": "Claude Code skill + hooks + slash commands + helper agents that make Claude work like a careful senior engineer (prompt, loop, context engineering and a natural human voice built in).",
+  "license": "MIT",
+  "bin": {
+    "human-engineer": "install.js"
+  },
+  "scripts": {
+    "test": "node --test tests/he-hook.test.js tests/he-hook-v2.test.js tests/he-hook-v3.test.js tests/install.test.js tests/install-v2.test.js tests/v3-content.test.js tests/repo-readiness.test.js",
+    "doctor": "node install.js --doctor",
+    "build:plugin": "node scripts/build-plugin.js",
+    "lint:docs": "node scripts/humanize-lint.js README.md QUICKSTART.md QUICKSTART.hi.md ROADMAP.md CODE_OF_CONDUCT.md docs/architecture.md docs/customize.md docs/faq.md docs/launch-kit.md",
+    "build:docs": "node scripts/build-docs.js",
+    "build:assets": "node scripts/build-assets.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itzmoksh01/human-engineer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/itzmoksh01/human-engineer/issues"
+  },
+  "homepage": "https://itzmoksh01.github.io/human-engineer/",
+  "author": "itzmoksh01",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "ai-coding",
+    "hooks",
+    "guardrails",
+    "prompt-engineering",
+    "context-engineering",
+    "developer-tools",
+    "safety",
+    "skills"
+  ]
+}

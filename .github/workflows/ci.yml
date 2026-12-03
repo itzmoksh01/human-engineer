@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+  consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generated files are up to date
+        run: |
+          node scripts/build-plugin.js
+          node scripts/build-assets.js
+          node scripts/build-docs.js
+          test -z "$(git status --porcelain plugin .claude-plugin assets docs)" || (git status --porcelain plugin .claude-plugin assets docs; echo "Run the three build scripts and commit the result"; exit 1)
+      - name: Docs read like a person wrote them
+        run: node scripts/humanize-lint.js README.md QUICKSTART.md QUICKSTART.hi.md ROADMAP.md CODE_OF_CONDUCT.md docs/architecture.md docs/customize.md docs/faq.md

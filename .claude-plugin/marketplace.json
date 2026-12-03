@@ -1,0 +1,14 @@
+{
+  "name": "human-engineer-marketplace",
+  "owner": {
+    "name": "human-engineer contributors"
+  },
+  "plugins": [
+    {
+      "name": "human-engineer",
+      "source": "./plugin",
+      "description": "Careful senior-engineer workflow for Claude Code: skill, 19 commands, 3 review agents, safety hooks, natural voice.",
+      "version": "3.0.0"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "human-engineer",
+  "version": "3.0.0",
+  "description": "Makes Claude work like a careful senior engineer: research before code, smallest diff, honest verification, safety hooks, plain-language mode, natural voice.",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "workflow",
+    "safety",
+    "hooks",
+    "non-coder",
+    "prompt-engineering",
+    "context-engineering"
+  ]
+}
